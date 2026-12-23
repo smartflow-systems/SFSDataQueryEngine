@@ -6,7 +6,7 @@
 
 > Transform natural language into powerful SQL queries. Visualize insights instantly. Make data-driven decisions faster than ever.
 
-**DataLens** by SmartFlow Systems is a professional, production-ready data analytics platform that uses AI to translate natural language questions into optimized SQL queries, with advanced visualization and export capabilities.
+**DataLens** by SmartFlow Systems is a data analytics platform in development that uses AI to translate natural language questions into optimized SQL queries, with advanced visualization and export capabilities.
 
 ## ✨ Features
 
